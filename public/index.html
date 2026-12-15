@@ -1,0 +1,416 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentik Software SPA | Desarrollo de software a medida</title>
+  <meta name="description" content="Agentik Software SPA. Diseñamos y construimos software a medida, APIs e integraciones, y soluciones con IA para empresas que quieren operar mejor y crecer." />
+  <meta name="theme-color" content="#0F1C31" />
+  <meta property="og:title" content="Agentik Software SPA" />
+  <meta property="og:description" content="Software a medida, integraciones y soluciones con IA. Construimos productos digitales que hacen funcionar mejor a tu negocio." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio" aria-label="Agentik Software, ir al inicio">
+        <img src="/agentik-logo-dark.svg" alt="Agentik Software" class="brand-logo brand-logo--dark" width="180" height="56" />
+        <img src="/agentik-logo-light.svg" alt="Agentik Software" class="brand-logo brand-logo--light" width="180" height="56" />
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="nav-link" href="#proceso">Cómo trabajamos</a></li>
+          <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+        </ul>
+        <a class="btn btn--small btn--primary" href="#contacto">Hablemos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow--a"></div>
+        <div class="hero-glow hero-glow--b"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Desarrollo de software &middot; Chile
+          </p>
+          <h1 class="hero-title">
+            Software que hace
+            <span class="text-accent">funcionar</span>
+            a tu negocio.
+          </h1>
+          <p class="hero-lead">
+            En <strong>Agentik Software</strong> diseñamos y construimos productos digitales a medida:
+            aplicaciones web, APIs, integraciones y soluciones con IA que resuelven problemas reales
+            y escalan contigo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#contacto">
+              Conversemos tu proyecto
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-dot" aria-hidden="true"></span>
+              <span>Desarrollo a medida</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot" aria-hidden="true"></span>
+              <span>Integraciones &amp; APIs</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot" aria-hidden="true"></span>
+              <span>IA aplicada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">agentik.service.ts</span>
+              <span class="window-badge">TS</span>
+            </div>
+            <div class="code-window-body">
+<pre><code><span class="tok-kw">import</span> { <span class="tok-type">Injectable</span> } <span class="tok-kw">from</span> <span class="tok-str">'@nestjs/common'</span>;
+
+<span class="tok-dec">@Injectable</span>()
+<span class="tok-kw">export class</span> <span class="tok-type">AgentikService</span> {
+  <span class="tok-fn">buildSolution</span>(<span class="tok-arg">idea</span>: <span class="tok-type">string</span>) {
+    <span class="tok-kw">return</span> {
+      <span class="tok-prop">from</span>: idea,
+      <span class="tok-prop">to</span>: <span class="tok-str">'producto real'</span>,
+      <span class="tok-prop">quality</span>: <span class="tok-str">'production-ready'</span>,
+      <span class="tok-prop">delivery</span>: <span class="tok-str">'iterativa'</span>,
+    };
+  }
+}</code></pre>
+            </div>
+            <div class="code-window-footer">
+              <span class="status-pill"><span class="status-dot"></span>listo para construir</span>
+              <span class="footer-note">NestJS &middot; TypeScript &middot; Cloud</span>
+            </div>
+          </div>
+          <div class="float-card float-card--a">
+            <div class="float-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="float-card-title">Entrega ágil</p>
+              <p class="float-card-text">Valor desde la primera iteración</p>
+            </div>
+          </div>
+          <div class="float-card float-card--b">
+            <div class="float-card-icon float-card-icon--soft">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="float-card-title">Foco en calidad</p>
+              <p class="float-card-text">Código mantenible y seguro</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#servicios" aria-label="Bajar a servicios">
+        <span class="scroll-hint-line"></span>
+        <span>scroll</span>
+      </a>
+    </section>
+    <!-- SERVICES -->
+    <section class="section section--soft" id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Servicios</p>
+          <h2 class="section-title">Lo que <span class="text-accent">construimos</span>.</h2>
+          <p class="section-lead">Acompañamos a tu negocio desde la idea hasta la puesta en marcha, con tecnología moderna y un enfoque práctico.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h5M8 12h8M8 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service-title">Software a medida</h3>
+            <p class="service-text">Aplicaciones web y sistemas internos diseñados alrededor de tu operación. Nada genérico: software que calza con tu forma de trabajar.</p>
+            <ul class="service-tags">
+              <li>Aplicaciones web</li>
+              <li>Sistemas internos</li>
+              <li>Portales</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h3v3H7V7Zm7 0h3v3h-3V7ZM7 14h3v3H7v-3Zm6.5-2.5 1-1M12.5 9.5l-1-1M10 15.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service-title">APIs e integraciones</h3>
+            <p class="service-text">Conectamos tus sistemas para que la información fluya sola. Menos trabajo manual, menos errores, más velocidad operativa.</p>
+            <ul class="service-tags">
+              <li>APIs REST</li>
+              <li>Integración de sistemas</li>
+              <li>Automatización</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v2.5M12 18.5V21M4.22 7 6.4 8.25M17.6 15.75 19.78 17M3 12h2.5M18.5 12H21M4.22 17 6.4 15.75M17.6 8.25 19.78 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3 class="service-title">Soluciones con IA</h3>
+            <p class="service-text">Incorporamos inteligencia artificial donde aporta valor real: asistentes, automatización de procesos y herramientas que potencian a tu equipo.</p>
+            <ul class="service-tags">
+              <li>Asistentes IA</li>
+              <li>Automatización inteligente</li>
+              <li>Flujos con LLMs</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 12a8 8 0 1 0 2.34-5.66" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 5v3h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="service-title">Modernización &amp; soporte</h3>
+            <p class="service-text">Evolucionamos sistemas existentes para hacerlos más rápidos, mantenibles y preparados para crecer, sin detener tu operación.</p>
+            <ul class="service-tags">
+              <li>Modernización</li>
+              <li>Optimización</li>
+              <li>Evolución continua</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="proceso">
+      <div class="container process-layout">
+        <div class="process-intro">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Cómo trabajamos</p>
+          <h2 class="section-title">De la idea al <span class="text-accent">producto</span>, sin vueltas.</h2>
+          <p class="section-lead">Trabajamos de forma cercana e iterativa. Priorizamos lo que genera valor y entregamos avances reales en cada etapa.</p>
+          <div class="process-note">
+            <div class="process-note-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10.2a4.2 4.2 0 0 1 7-3 4.2 4.2 0 0 1 7 3c0 5.85-7 10.2-7 10.2Z" stroke="currentColor" stroke-width="1.6"/><path d="M9.25 10.75 11 12.5l3.75-3.75" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p>Nos involucramos con tu negocio para construir la solución correcta, no solo la más rápida.</p>
+          </div>
+        </div>
+
+        <ol class="process-steps">
+          <li class="process-step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 class="step-title">Descubrimiento</h3>
+              <p class="step-text">Entendemos tu problema, tu contexto y tus objetivos. Definimos juntos qué vale la pena construir primero.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 class="step-title">Diseño &amp; propuesta</h3>
+              <p class="step-text">Proponemos una solución clara, con alcance, arquitectura y un plan de entrega realista.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 class="step-title">Construcción iterativa</h3>
+              <p class="step-text">Desarrollamos en ciclos cortos, con entregas visibles y feedback constante. Ves el progreso, no solo el final.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3 class="step-title">Lanzamiento &amp; evolución</h3>
+              <p class="step-text">Ponemos en producción, medimos y seguimos mejorando. Tu software crece junto a tu negocio.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- ABOUT / WHY -->
+    <section class="section section--dark" id="nosotros">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-line" aria-hidden="true"></span>Nosotros</p>
+          <h2 class="section-title section-title--light">Un equipo técnico con <span class="text-accent">mentalidad de producto</span>.</h2>
+          <p class="section-lead section-lead--light">
+            <strong>Agentik Software SPA</strong> es una empresa de desarrollo de software enfocada en construir soluciones
+            que realmente se usan. Combinamos ingeniería sólida con una forma de trabajo cercana y transparente.
+          </p>
+          <p class="about-text">
+            No solo escribimos código: nos hacemos cargo del problema. Entendemos el contexto de tu negocio,
+            proponemos la solución adecuada y la llevamos a producción con estándares de calidad profesional.
+          </p>
+          <div class="about-signals">
+            <div class="signal">
+              <p class="signal-value">A medida</p>
+              <p class="signal-label">Soluciones pensadas para tu operación</p>
+            </div>
+            <div class="signal">
+              <p class="signal-value">Calidad</p>
+              <p class="signal-label">Código claro, mantenible y seguro</p>
+            </div>
+            <div class="signal">
+              <p class="signal-value">Cercanía</p>
+              <p class="signal-label">Comunicación directa y honesta</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-panel">
+          <div class="about-panel-inner">
+            <p class="panel-kicker">Nuestra forma de construir</p>
+            <ul class="check-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span><strong>Arquitectura sólida</strong> desde el día uno, para que el sistema pueda crecer.</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span><strong>Entrega iterativa</strong> con avances visibles y feedback constante.</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span><strong>Tecnología moderna</strong> elegida por lo que aporta, no por moda.</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span><strong>Compromiso real</strong> con el resultado y con tu operación.</span>
+              </li>
+            </ul>
+            <div class="panel-tech">
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">NestJS</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Cloud</span>
+              <span class="tech-pill">APIs</span>
+              <span class="tech-pill">IA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="section section--cta" id="contacto">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Contacto</p>
+          <h2 class="section-title">Hagamos realidad tu <span class="text-accent">próximo proyecto</span>.</h2>
+          <p class="section-lead">Cuéntanos qué necesitas. Te respondemos con una mirada honesta y una propuesta clara para avanzar.</p>
+          <div class="contact-points">
+            <div class="contact-point">
+              <div class="contact-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 8v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8m18 0a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2m18 0-8.35 5.57a1.2 1.2 0 0 1-1.3 0L3 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-point-label">Correo</p>
+                <a class="contact-point-value" href="mailto:contacto@agentik.cl">contacto@agentik.cl</a>
+              </div>
+            </div>
+            <div class="contact-point">
+              <div class="contact-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-7-10a7 7 0 1 1 14 0c0 5.65-7 10-7 10Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="11" r="2.8" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <div>
+                <p class="contact-point-label">Ubicación</p>
+                <p class="contact-point-value">Chile</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <form class="contact-form" id="contact-form" action="mailto:contacto@agentik.cl" method="post" enctype="text/plain">
+            <div class="form-field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@empresa.com" required />
+            </div>
+            <div class="form-field">
+              <label for="message">¿En qué te podemos ayudar?</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos brevemente sobre tu proyecto..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar mensaje
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-note">También puedes escribirnos directo a <a href="mailto:contacto@agentik.cl">contacto@agentik.cl</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/agentik-logo-light.svg" alt="Agentik Software" width="170" height="52" />
+        <p class="footer-tagline">Software a medida, hecho con criterio.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-heading">Empresa</p>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proceso">Cómo trabajamos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Contacto</p>
+          <ul>
+            <li><a href="mailto:contacto@agentik.cl">contacto@agentik.cl</a></li>
+            <li><span class="footer-muted">Chile</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Agentik Software SPA. Todos los derechos reservados.</p>
+      <p class="footer-muted">Construido con NestJS &amp; desplegado en Cloudflare.</p>
+    </div>
+  </footer>
+
+  <script src="/main.js"></script>
+</body>
+</html>

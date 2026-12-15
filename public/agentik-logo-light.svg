@@ -1,0 +1,19 @@
+﻿<svg width="220" height="68" viewBox="0 0 220 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .wordmark { font-family: 'Plus Jakarta Sans', 'DM Sans', 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.5px; }
+      .tag { font-family: 'Plus Jakarta Sans', 'DM Sans', 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 9px; letter-spacing: 3.2px; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip0)">
+    <path d="M5.73999 16.4L12.3 9.84003L36.08 33.62L12.3 57.4L5.73999 50.84L22.96 33.62L5.73999 16.4Z" fill="#83C7FF"/>
+    <path d="M32.8 47.56H61.5V54.12L58.22 57.4H32.8V47.56Z" fill="#83C7FF"/>
+  </g>
+  <text class="wordmark" x="72" y="41" fill="#EFF7FF">agentik</text>
+  <text class="tag" x="73" y="55" fill="#9FB3C8">SOFTWARE</text>
+  <defs>
+    <clipPath id="clip0">
+      <rect width="67.24" height="67.24" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>
